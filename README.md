@@ -1,76 +1,40 @@
-<p align="right"> 
-    <img src="https://komarev.com/ghpvc/?username=saiteja12-g&label=Profile%20views&color=0e75b6&style=flat" alt="Sai Teja Gilukara" /> 
+<h1 align="center">Hi, I'm Sai Teja Gilukara 👋</h1>
+
+<h3 align="center">Machine Learning Engineer · Generative AI, RAG and LLM fine-tuning · Production ML on GCP and AWS</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sai-gilukara/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:saitejagilukara25@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=red" /></a>
+  <a href="https://www.youtube.com/@saitejagilukara4744"><img src="https://img.shields.io/badge/Project_demos-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
 </p>
 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Sai+Teja+Gilukara!" />
-</h1>
+I'm an ML engineer with 4+ years building machine learning systems that run in production: time-series forecasting, recommendation engines, and LLM-powered retrieval and ranking. I hold an M.Eng. in Robotics from the University of Maryland, College Park.
 
+### What I work on
 
-<h3 align="center">Building AI and Robotics Systems to Solve Real Life Challenges
-</h3>
+- **Production ML on GCP:** forecasting and clustering-based recommendation pipelines with Airflow (Cloud Composer), BigQuery, Dataproc and Spark, with test suites and safe schema migrations.
+- **LLM systems:** hybrid RAG (FAISS dense + BM25 sparse retrieval), multi-agent orchestration with LangGraph, and QLoRA fine-tuning of open-source LLMs.
+- **MLOps:** Docker, Cloud Run, CI/CD, model retraining and drift monitoring.
+- **Earlier:** demand forecasting and hybrid recommender systems for retail, and robotics perception and planning at UMD.
 
-<br>
+### Featured projects
 
-<div align="center">
-  
-🔭 I’m currently working with **LLMs, RAG models, Machine Learning and Deep Learning models, Software Development and Robotics**
+| Project | What it does | Stack |
+|---|---|---|
+| [Research Paper Assistant](https://github.com/saiteja12-g/deep_research_final) | Crawls arXiv citation graphs, builds a Neo4j + ChromaDB knowledge base, and has CrewAI agents write a cited review paper | CrewAI, LangChain, GPT-4, Neo4j, ChromaDB, Streamlit |
+| [EngageAI](https://github.com/saiteja12-g/EngageAI) | Expert-style conversational assistant using a QLoRA fine-tuned 7B LLM plus RAG, with an OpenAI baseline | PyTorch, Transformers, PEFT, bitsandbytes, ChromaDB |
+| [Visually Impaired Navigation Assistance](https://github.com/saiteja12-g/Helping-Blind-People) | Live camera captioning with a transformer model, spoken aloud in real time | ExpansionNet v2, Swin Transformer, ONNX, TensorRT |
+| [Cheerleader](https://github.com/saiteja12-g/Cheerleader) | Prototype LLM companion with structured outputs and long-term memory | OpenAI API, Pydantic, SQLite, pytest |
+| [CBAGAN-RRT](https://github.com/saiteja12-g/CBAGAN-RRT) | Self-attention GAN predicts where to sample so RRT finds paths faster | PyTorch, GANs, RRT |
+| [ARIAC 2024](https://github.com/saiteja12-g/ariac_2024) | ROS 2 factory robotics system with YOLO and ArUco perception and fault recovery | ROS 2, MoveIt, YOLO, C++ |
 
-👨‍💻 All of my projects demos are available at [https://www.youtube.com/@saitejagilukara4744](https://www.youtube.com/@saitejagilukara4744)
+### Tools
 
-💬 Ask me about **Machine Learning, Deployment of AI models with AWS and GCP, Deep Learning, Robotics**
+**Languages:** Python, SQL, C++, Bash
+**ML / GenAI:** PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers, LangChain, LangGraph, PEFT / LoRA
+**Data and MLOps:** Airflow, BigQuery, Spark, Dataproc, MLflow, Docker, Kubernetes
+**Cloud:** GCP (Vertex AI, Cloud Run, Cloud Functions), AWS (SageMaker, EC2, Lambda)
 
-📫 How to reach me **saitejagilukara25@gmail.com**
-</div>
-
-<div align="center"> 
-  <a href="mailto:saitejagilukara25@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/sai-teja-gilukara-081a791b0/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://saiteja12-g.github.io/saitejag.github.io/" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" />
-  </a>
-</div>
-
- <hr/>
-
- <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,cmake,c,matlab,github,pytorch,opencv,latex,windows,linux" />
-  <br>
-  <img src="https://skillicons.dev/icons?i=vscode,ros,docker,html,ai,nodejs,mongodb,aws,ubuntu" />
-  <br>
-</div>
-
-<br/>
-<hr/>
-
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/saiteja12-g/saiteja12-g/output/github-contribution-grid-snake.svg" />
-  <br/><br/><br/>
-</div>
-<hr/>
-
-<h2 align="center">⚡ Stats ⚡</h2>
-
-<br>
-<div align="center">
-    <img width=390 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=saiteja12-g&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats-six-psi-62.vercel.app/api?username=saiteja12-g&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-
-  <img width=325 align="center" src="https://github-readme-stats-six-psi-62.vercel.app/api/top-langs/?username=saiteja12-g&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
-  </br>
-</div>
-
-<br/><br/>
-
-<hr/>
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+for+visiting!+✌️" />
-</h1>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,gcp,aws,docker,kubernetes,postgres,cpp,ros,linux,git" />
+</p>
