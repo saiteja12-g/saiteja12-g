@@ -27,6 +27,9 @@ I'm an ML engineer with 4+ years building machine learning systems that run in p
 | [Cheerleader](https://github.com/saiteja12-g/Cheerleader) | Prototype LLM companion with structured outputs and durable memory notes | OpenAI API, Pydantic, SQLite, pytest | [▶ Live](https://saiteja12-g.github.io/Cheerleader/walkthrough.html) |
 | [CBAGAN-RRT](https://github.com/saiteja12-g/CBAGAN-RRT) | Attention GAN (CBAM) predicts where to sample, so RRT reaches the goal with fewer nodes and less time | PyTorch, GANs, RRT | [▶ Live](https://saiteja12-g.github.io/CBAGAN-RRT/walkthrough.html) |
 | [ARIAC 2024](https://github.com/saiteja12-g/ariac_2024) | ROS 2 factory robotics system with YOLO and ArUco perception and fault recovery | ROS 2, MoveIt, YOLO, C++ | [▶ Live](https://saiteja12-g.github.io/ariac_2024/walkthrough.html) |
+| [Mission Quizify](https://github.com/saiteja12-g/mission-quizify) | Turns your own PDFs into multiple-choice quizzes with RAG and Gemini on Vertex AI | LangChain, Vertex AI, Gemini, Chroma, Streamlit | [▶ Live](https://saiteja12-g.github.io/mission-quizify/walkthrough.html) |
+| [ClearVisa](https://github.com/saiteja12-g/h1b_processor) | Resume-to-job match plus visa timing and education checks, combined into an H-1B readiness report | OpenAI API, Streamlit, PyPDF2 | [▶ Live](https://saiteja12-g.github.io/h1b_processor/walkthrough.html) |
+| [Lightweight Pose Estimation on CPU](https://github.com/saiteja12-g/Light-weight-Pose-Estimation-on-CPU) | Real-time multi-person pose estimation on a CPU with Lightweight OpenPose, exportable to ONNX and OpenVINO | PyTorch, OpenCV, ONNX, OpenVINO | [▶ Live](https://saiteja12-g.github.io/Light-weight-Pose-Estimation-on-CPU/walkthrough.html) |
 
 ### Tools
 
