@@ -19,14 +19,14 @@ I'm an ML engineer with 4+ years building machine learning systems that run in p
 
 ### Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Research Paper Assistant](https://github.com/saiteja12-g/deep_research_final) | Crawls arXiv citation graphs, builds a Neo4j + ChromaDB knowledge base, and has CrewAI agents write a cited review paper | CrewAI, LangChain, GPT-4, Neo4j, ChromaDB, Streamlit |
-| [EngageAI](https://github.com/saiteja12-g/EngageAI) | Expert-style conversational assistant using a QLoRA fine-tuned 7B LLM plus RAG, with an OpenAI baseline | PyTorch, Transformers, PEFT, bitsandbytes, ChromaDB |
-| [Visually Impaired Navigation Assistance](https://github.com/saiteja12-g/Helping-Blind-People) | Live camera captioning with a transformer model, spoken aloud in real time | ExpansionNet v2, Swin Transformer, ONNX, TensorRT |
-| [Cheerleader](https://github.com/saiteja12-g/Cheerleader) | Prototype LLM companion with structured outputs and long-term memory | OpenAI API, Pydantic, SQLite, pytest |
-| [CBAGAN-RRT](https://github.com/saiteja12-g/CBAGAN-RRT) | Self-attention GAN predicts where to sample so RRT finds paths faster | PyTorch, GANs, RRT |
-| [ARIAC 2024](https://github.com/saiteja12-g/ariac_2024) | ROS 2 factory robotics system with YOLO and ArUco perception and fault recovery | ROS 2, MoveIt, YOLO, C++ |
+| Project | What it does | Stack | Walkthrough |
+|---|---|---|---|
+| [Research Paper Assistant](https://github.com/saiteja12-g/deep_research_final) | Crawls arXiv citation graphs, builds a Neo4j + ChromaDB knowledge base, and has CrewAI agents write a cited review paper | CrewAI, LangChain, GPT-4, Neo4j, ChromaDB, Streamlit | [▶ Live](https://saiteja12-g.github.io/deep_research_final/walkthrough.html) |
+| [EngageAI](https://github.com/saiteja12-g/EngageAI) | Expert-style conversational assistant using a QLoRA fine-tuned 7B LLM plus RAG, with an OpenAI baseline | PyTorch, Transformers, PEFT, bitsandbytes, ChromaDB | [▶ Live](https://saiteja12-g.github.io/EngageAI/walkthrough.html) |
+| [Visually Impaired Navigation Assistance](https://github.com/saiteja12-g/Helping-Blind-People) | Live camera captioning with a transformer model, spoken aloud in real time | ExpansionNet v2, Swin Transformer, ONNX, TensorRT | [▶ Live](https://saiteja12-g.github.io/Helping-Blind-People/walkthrough.html) |
+| [Cheerleader](https://github.com/saiteja12-g/Cheerleader) | Prototype LLM companion with structured outputs and durable memory notes | OpenAI API, Pydantic, SQLite, pytest | [▶ Live](https://saiteja12-g.github.io/Cheerleader/walkthrough.html) |
+| [CBAGAN-RRT](https://github.com/saiteja12-g/CBAGAN-RRT) | Attention GAN (CBAM) predicts where to sample, so RRT reaches the goal with fewer nodes and less time | PyTorch, GANs, RRT | [▶ Live](https://saiteja12-g.github.io/CBAGAN-RRT/walkthrough.html) |
+| [ARIAC 2024](https://github.com/saiteja12-g/ariac_2024) | ROS 2 factory robotics system with YOLO and ArUco perception and fault recovery | ROS 2, MoveIt, YOLO, C++ | [▶ Live](https://saiteja12-g.github.io/ariac_2024/walkthrough.html) |
 
 ### Tools
 
